@@ -1,0 +1,9 @@
+name: stream_idle_proxy
+description: A lightweight stream/future proxy that detects idle state (no active connections) after a configurable timeout.
+version: 0.0.1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^5.1.1
